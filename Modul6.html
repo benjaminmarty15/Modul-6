@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Data Pengguna</title>
+    <link rel="stylesheet" href="/css/Modul6.css">
+</head>
+
+<body>
+    <h1 class="Identitas">Benjamin Marty Sitompul || 607022400047</h1>
+    <div class="form-container">
+        <h2 class="judul">Formulir Data Pengguna</h2>
+
+        <form id="userForm">
+            <label for="nama">Nama Lengkap:</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+
+            <label for="email">Alamat Email:</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+
+
+            <label for="usia">Usia:</label>
+            <input type="number" id="usia" name="usia" placeholder="Masukkan usia" min="1" required>
+
+
+            <button type="submit">Kirim</button>
+        </form>
+
+
+        <p id="hasil"></p>
+    </div>
+
+    <script src="/JavaScript/Modul6.js"></script>
+</body>
+
+</html>
